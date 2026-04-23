@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Portfolio</h1>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-corner hero-corner-tl"></div>
+          <h2>Hello, my name is <span class="hero-name">Angie Lee Doblon</span></h2>
+          <h2>I'm a <span class="hero-highlight">Computer Engineering Student</span><span class="hero-cursor">|</span></h2>
+          <p>I am a Computer Engineering student at ESSU with a focus on Big Data Analytics.<br>
+            I specialize in building efficient systems and turning complex data into clear, actionable insights....</p>
+          <div class="hero-buttons">
+            <a href="https://github.com/your-github" target="_blank" class="btn btn-github">GitHub Profile</a>
+            <a href="#projects" class="btn btn-projects">View Projects</a>
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <div class="hero-corner hero-corner-tr"></div>
+          <img src="picture/image.png" alt="Profile" class="hero-image">
+          <div class="hero-corner hero-corner-br"></div>
+        </div>
+        <button class="gear-btn" onclick="toggleThemePanel()" aria-label="Theme settings">
+          <span class="gear-icon">⚙️</span>
+        </button>
+      </div>
+      <div class="theme-panel" id="themePanel">
+        <h3>Theme Settings</h3>
+        <div class="theme-panel-row">
+          <span>Color:</span>
+          <div class="theme-swatches">
+            <button onclick="setTheme('blue')" class="theme-swatch blue" aria-label="Blue"></button>
+            <button onclick="setTheme('red')" class="theme-swatch red" aria-label="Red"></button>
+            <button onclick="setTheme('green')" class="theme-swatch green" aria-label="Green"></button>
+            <button onclick="setTheme('purple')" class="theme-swatch purple" aria-label="Purple"></button>
+            <button onclick="setTheme('orange')" class="theme-swatch orange" aria-label="Orange"></button>
+            <button onclick="setTheme('pink')" class="theme-swatch pink" aria-label="Pink"></button>
+          </div>
+        </div>
+        <div class="theme-panel-row">
+          <span>Mode:</span>
+          <div class="theme-mode-btns">
+            <button onclick="setLightMode()" class="theme-mode-btn" aria-label="Light Mode">☀️</button>
+            <button onclick="setDarkMode()" class="theme-mode-btn" aria-label="Dark Mode">🌙</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about-section">
+      <h2>About Me</h2>
+      <div class="about-underline"></div>
+      <div class="about-main">
+        <div class="about-intro">
+          <h3>I'm <span class="about-name">Angie Lee Doblon</span> and <span class="about-role">Computer Engineering Student</span></h3>
+          <p>"Fueling my journey at ESSU with coffee and code, I am a Computer Engineering student diving deep into Big Data Analytics. I specialize in engineering systems that are as secure as they are scalable, transforming today’s complex information into tomorrow’s insights."</p>
+        </div>
+        <div class="about-details">
+          <div class="about-details-col">
+            <div><b>Birthday :</b> 13 December 2004</div>
+            <div><b>Website :</b> www.domain.com</div>
+            <div><b>Program :</b> BS in Computer Engineering</div>
+            <div><b>Address :</b> Llorente, Eaastern Samar</div>
+          </div>
+          <div class="about-details-col">
+            <div><b>Age :</b> 21</div>
+            <div><b>Email :</b> angiedoblon5@gmail.com</div>
+            <div><b>Phone :</b> +93 952 566 9315</div>
+            <div><b>Freelance :</b> Available</div>
+          </div>
+        </div>
+        <div class="about-buttons">
+          <a href="CV_Angielee_Doblon.docx" class="btn btn-cv">Download CV</a>
+          <a href="#contact" class="btn btn-hire">Hire Me</a>
+        </div>
+      </div>
+    </section>
+    <section id="timeline" class="timeline-section">
+      <h2>Education & Experience</h2>
+      <div class="timeline-container">
+        <div class="timeline-list">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>2023 - present</span></div>
+            <div class="timeline-title">BS in Computer Engineering</div>
+            <div class="timeline-title">EASTERN SAMAR STATE UNIVERSITY (ESSU)</div>
+            <div class="timeline-desc">Focusing on the intersection of hardware and software. Currently developing the Pa-Buy Bes! logistics platform and the Safepath smart streetlight system.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>2016 - 2023</span></div>
+            <div class="timeline-title">High School Graduate</div>
+            <div class="timeline-title">LLORENTE NATIONAL HIGH SCHOOL</div>
+            <div class="timeline-desc">Completed secondary education with a strong foundation in science and mathematics, preparing for a career in engineering and technology.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date"><span>2011 - 2016</span></div>
+            <div class="timeline-title">Elementary Education</div>
+            <div class="timeline-title">NAUBAY ELEMENTARY SCHOOL</div>
+            <div class="timeline-desc">Started my academic journey and developed an early interest in problem-solving and logic.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="projects-section">
+      <h2>Engineering Projects</h2>
+      <div class="projects-underline"></div>
+      <div class="projects-list">
+        <div class="project-card">
+          <h3 class="project-title">Pa-Buy Bes!</h3>
+          <div class="project-subtitle">ESSU Campus Pasabuy Service</div>
+          <p class="project-desc">A web-based logistics platform designed for ESSU students. It features an integrated dashboard for runners and administrators to manage on-campus delivery requests efficiently.</p>
+          <div class="project-actions">
+            <a href="https://www.facebook.com/share/17MMM7CBXa/" class="btn btn-project-primary">Visit Page</a>
+            <a href="Project Details.pdf" class="btn btn-project-secondary">View Details</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <h3 class="project-title">Safepath</h3>
+          <div class="project-subtitle">Smart Streetlight System</div>
+          <p class="project-desc">An eco-friendly solar-powered adaptive streetlight system. It uses sound and impact sensors to detect emergencies and trigger acoustic beacons for campus safety.</p>
+          <div class="project-actions">
+            <a href="Project_Details.pdf" class="btn btn-project-secondary">View Details</a>
+          </div>
+        </div>
+      </div
+    </section>
+    <section id="skills" class="skills-section">
+      <h2>Technical Skills</h2>
+      <div class="skills-underline"></div>
+      <div class="skills-list">
+        <div class="skill-card">
+          <h3 class="skill-title">Big Data Analytics</h3>
+          <ul class="skill-items">
+            <li>Apache Hadoop & Spark</li>
+            <li>AWS Academy Cloud Architecture</li>
+            <li>SQL & NoSQL Databases</li>
+            <li>Statistical Data Analysis</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3 class="skill-title">Hardware & Networking</h3>
+          <ul class="skill-items">
+            <li>Cisco Packet Tracer (LAN/WAN)</li>
+            <li>VPN Tunneling & Configuration</li>
+            <li>Embedded Systems (Arduino)</li>
+            <li>Fedora Linux & Dual-Boot</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3 class="skill-title">Software & Productivity</h3>
+          <ul class="skill-items">
+            <li>Microsoft Office Suite (Excel/Word/PPT)</li>
+            <li>Web Development (HTML/CSS)</li>
+            <li>Version Control (GitHub)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="contact"><h2>Contact</h2><p>Get in touch...</p></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
